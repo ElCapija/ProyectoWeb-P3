@@ -1,0 +1,321 @@
+/* chupelo playin */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: "Poppins", sans-serif;
+    background-color: #eef2f7;
+}
+
+
+
+
+/* cabecera */
+
+header{
+    background: linear-gradient(to right, #0f172a, #1e3a8a); /* degradado de color */
+    color: white;
+    padding: 70px 8%;
+}
+
+.contenido-cabecera{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+    flex-wrap: wrap;
+}
+
+.texto-cabecera{
+    flex: 1;
+    min-width: 320px;
+}
+
+.logo{
+    width: 85px;
+    margin-bottom: 20px;
+}
+
+.texto-cabecera h1{
+    font-size: 2.8rem;
+    margin-bottom: 20px;
+}
+
+.texto-cabecera p{
+    font-size: 1.1rem;
+    line-height: 1.8;
+    max-width: 600px;
+}
+
+.imagen-cabecera{
+    flex: 1;
+    text-align: center;
+    min-width: 320px;
+}
+
+.imagen-cabecera img{
+    width: 100%;
+    max-width: 470px;
+    border-radius: 18px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+}
+
+
+
+
+/* menú */
+
+nav{
+    background-color: white;
+    padding: 18px 8%;
+    position: sticky;  /* menu siempre visible en el scroll */
+    top: 0; /* posicion */
+    z-index: 100; /* que quede por encima de los demas elementos */
+    box-shadow: 0 3px 8px rgba(0,0,0,0.08);
+}
+
+.menu{
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+    flex-wrap: wrap;
+}
+
+.menu a{
+    text-decoration: none;
+    color: #0f172a;
+    font-weight: 500;
+    transition: 0.3s; /* cambio de color gradual */
+}
+
+.menu a:hover{
+    color: #2563eb;
+}
+
+
+
+/* nosotros */
+
+#nosotros{
+    padding: 80px 8%;
+}
+
+#nosotros h2{
+    text-align: center;
+    font-size: 2.2rem;
+    color: #0f172a;
+    margin-bottom: 50px;
+}
+
+.contenido-nosotros{
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.empresa,
+.mision-valores{
+    flex: 1;
+    min-width: 320px;
+    background-color: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,.10);
+}
+
+.empresa h3,
+.mision-valores h3{
+    color: #1e3a8a;
+    margin-bottom: 15px;
+}
+
+.empresa p,
+.mision-valores p{
+    line-height: 1.8;
+    margin-bottom: 20px;
+    text-align: justify;
+}
+
+.mision-valores ul{
+    padding-left: 20px;
+}
+
+.mision-valores li{
+    margin-bottom: 10px;
+}
+
+
+
+/* servicios */
+
+#servicios{
+    padding: 80px 8%;
+}
+
+#servicios h2{
+    text-align: center;
+    font-size: 2.2rem;
+    color: #0f172a;
+    margin-bottom: 50px;
+}
+
+.contenido-servicios{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.servicio{
+    background-color: white;
+    width: 330px;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 8px 20px rgba(0,0,0,.10);
+    transition: .3s;
+}
+
+.servicio:hover{
+    transform: translateY(-8px); /*esto es lo que hace que la tarjeta se mueva al pasar el mouse */
+}
+
+.servicio img{
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.servicio h3{
+    color: #1e3a8a;
+    margin: 20px;
+}
+
+.servicio p{
+    margin: 0 20px 25px;
+    line-height: 1.7;
+    text-align: justify;
+}
+
+.servicio a{
+    display: inline-block;
+    margin: 0 20px 25px;
+    padding: 10px 18px;
+    background-color: #1e3a8a;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: .3s;
+}
+
+.servicio a:hover{
+    background-color: #2563eb;
+}
+
+
+/* proyectos */
+
+#proyectos{
+    padding: 80px 8%;
+}
+
+#proyectos h2{
+    text-align: center;
+    font-size: 2.2rem;
+    color: #0f172a;
+    margin-bottom: 50px;
+}
+
+.contenido-proyectos{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.proyecto{
+    background-color: white;
+    width: 330px;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 8px 20px rgba(0,0,0,.10);
+    transition: .3s;
+}
+
+.proyecto:hover{
+    transform: translateY(-8px);
+}
+
+.proyecto img{
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.proyecto h3{
+    color: #1e3a8a;
+    margin: 20px;
+}
+
+.proyecto p{
+    margin: 0 20px 25px;
+    line-height: 1.7;
+    text-align: justify;
+}
+
+
+
+/* clientes */
+
+#clientes{
+    padding: 80px 8%;
+}
+
+#clientes h2{
+    text-align: center;
+    font-size: 2.2rem;
+    color: #0f172a;
+    margin-bottom: 50px;
+}
+
+.contenido-clientes{
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.cliente{
+    background-color: white;
+    width: 250px;
+    padding: 25px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 8px 20px rgba(0,0,0,.10);
+    transition: .3s;
+}
+
+.cliente:hover{
+    transform: translateY(-8px);
+}
+
+.cliente img{
+    width: 110px;
+    height: 110px;
+    object-fit: contain;
+    margin-bottom: 20px;
+}
+
+.cliente h3{
+    color: #1e3a8a;
+    margin-bottom: 10px;
+}
+
+.cliente p{
+    font-size: .95rem;
+    line-height: 1.6;
+}
