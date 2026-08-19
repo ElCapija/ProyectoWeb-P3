@@ -439,13 +439,17 @@
                 Completa el siguiente formulario y uno de nuestros asesores se comunicará contigo lo antes posible.
             </p>
 
-            <form>
+            <form action="https://formsubmit.co/118290093@cuc.cr" method="POST">
 
-                <input type="text" placeholder="Nombre completo" required>
+                <input type="text" name="nombre" placeholder="Nombre completo" required>
 
-                <input type="email" placeholder="Correo electrónico" required>
+                <input type="email" name="email" placeholder="Correo electrónico" required>
 
-                <textarea placeholder="Escribe tu mensaje..." rows="6" required></textarea>
+                <textarea name="mensaje" placeholder="Escribe tu mensaje..." rows="6" required></textarea>
+
+                
+                <input type="hidden" name="_next" value="http://127.0.0.1:5500/index.html">
+                <input type="hidden" name="_captcha" value="false">
 
                 <button type="submit">Enviar Mensaje</button>
 
